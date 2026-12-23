@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://johnmart19.github.io/"><b>PORTFOLIO</b></a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://github.com/PocoF3Releases"><b>ANDROID PROJECTS</b></a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://github.com/johnmart19?tab=repositories"><b>REPOSITORIES</b></a>
@@ -22,6 +24,12 @@ I build Android ROMs and work on the details that make the hardware usable: came
 
 <br>
 <br>
+
+### Other projects
+
+- [**repoindex**](https://github.com/johnmart19/repoindex) turns large C/C++ workspaces into a local SQLite index, so you can find files, declarations, implementations, and include relationships without rescanning the tree for every query.
+- [**RuinedFooocus-Next**](https://github.com/johnmart19/RuinedFooocus-Next) combines on-device image generation and editing with local LLM chat, vision, and file attachments. It uses ComfyUI and llama.cpp and exposes an OpenAI-compatible API for chat and images.
+- [**Jarvis**](https://github.com/Personal-Stuffs-johnmart19/jarvis) started as a PC automation project and grew into a Windows desktop assistant. It brings chat and voice together with files, an editor, and terminals, with approval prompts for commands and file changes.
 
 ### My devices
 
