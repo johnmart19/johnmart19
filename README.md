@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://johnmart19.github.io/"><b>PORTFOLIO</b></a>
+  <a href="https://johnmart19.github.io/"><b>WEBSITE</b></a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://github.com/PocoF3Releases"><b>ANDROID PROJECTS</b></a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
@@ -14,7 +14,9 @@
 
 <br>
 
-I build Android ROMs and work on the details that make the hardware usable: camera pipelines, audio, kernel configuration and vendor integration. Python and Shell help me automate the repetitive parts.
+I build Android ROMs and work on the parts that make the hardware usable: camera, audio, kernel and vendor files. Python and Shell do the repetitive work.
+
+My [website](https://johnmart19.github.io/) shows what the Poco F3 builds add and lets you [take the phone apart in 3D](https://johnmart19.github.io/inside/).
 
 <br>
 
@@ -27,25 +29,25 @@ I build Android ROMs and work on the details that make the hardware usable: came
 
 ### Other projects
 
-- [**repoindex**](https://github.com/johnmart19/repoindex) turns large C/C++ workspaces into a local SQLite index, so you can find files, declarations, implementations, and include relationships without rescanning the tree for every query.
-- [**RuinedFooocus-Next**](https://github.com/johnmart19/RuinedFooocus-Next) combines on-device image generation and editing with local LLM chat, vision, and file attachments. It uses ComfyUI and llama.cpp and exposes an OpenAI-compatible API for chat and images.
-- [**Jarvis**](https://github.com/Personal-Stuffs-johnmart19/jarvis) started as a PC automation project and grew into a Windows desktop assistant. It brings chat and voice together with files, an editor, and terminals, with approval prompts for commands and file changes.
+- [**repoindex**](https://github.com/johnmart19/repoindex) searches huge C and C++ source trees from a local SQLite index, without scanning them again for every query.
+- [**RuinedFooocus-Next**](https://github.com/johnmart19/RuinedFooocus-Next) makes and edits images on your own GPU and chats with local models. It uses ComfyUI and llama.cpp and has an OpenAI-compatible API.
+- [**Jarvis**](https://github.com/Personal-Stuffs-johnmart19/jarvis) is a Windows desktop assistant with chat, voice, files, an editor and terminals. It asks before it runs a command or changes a file.
 
 ### My devices
 
 <p>
-  <img src="assets/f3.svg" width="49%" alt="Poco F3 — alioth, ROM development" />
-  <img src="assets/f8.svg" width="49%" alt="Poco F8 Ultra — personal device" />
+  <img src="assets/f3.svg" width="49%" alt="Poco F3 (alioth), ROM development" />
+  <img src="assets/f8.svg" width="49%" alt="Poco F8 Ultra, personal device" />
 </p>
 
 ### Under the hood
 
 **Android / AOSP** &nbsp; · &nbsp; **Java** &nbsp; · &nbsp; **Kotlin** &nbsp; · &nbsp; **Python** &nbsp; · &nbsp; **Shell** &nbsp; · &nbsp; **Git**
 
-Ubuntu + WSL on Windows. From build scripts to on-device debugging.
+Ubuntu in WSL on Windows, from build scripts to debugging on the phone.
 
 <details>
-<summary><strong>Workstation & hardware</strong></summary>
+<summary><strong>Workstation and hardware</strong></summary>
 
 <br>
 
